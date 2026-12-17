@@ -13,6 +13,7 @@ import { DashboardModule } from '@modules/dashboard/dashboard.module';
 import { TenderComparisonModule } from '@modules/tender-comparison/tender-comparison.module';
 import { CompanyProfileModule } from '@modules/company-profile/company-profile.module';
 import { ProposalModule } from '@modules/proposals/proposal.module';
+import { AiAgentModule } from '@modules/ai-agent/ai-agent.module';
 
 @Module({
   imports: [
@@ -31,7 +32,8 @@ import { ProposalModule } from '@modules/proposals/proposal.module';
     DashboardModule,
     TenderComparisonModule,
     CompanyProfileModule,
-    ProposalModule
+    ProposalModule,
+    AiAgentModule
   ],
 })
 export class AppModule {}

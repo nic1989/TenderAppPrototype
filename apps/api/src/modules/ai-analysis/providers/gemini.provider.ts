@@ -12,7 +12,7 @@ export class GeminiProvider {
       apiKey: this.configService.get<string>('GEMINI_API_KEY')!,
     });
 
-    this.model = this.configService.get<string>('GEMINI_MODEL') ?? 'gemini-2.5-flash';
+    this.model = this.configService.get<string>('GEMINI_MODEL') ?? 'models/gemini-3.1-flash-lite';
   }
 
   async analyze(prompt: string): Promise<string> {
